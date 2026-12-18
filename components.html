@@ -18,7 +18,7 @@
 
 <h2>MG90 Servo</h2>
 
-<p>The motor needs more current than a Pico pin can supply, so a transistor switches it on and off for the Pico. We tested the transistor on an LED first: the LED blinks once a second, driven only through the transistor.</p>
+<p>The MG90S receives a 50 Hz PWM signal from the ESP32 on GPIO18. The width of each pulse represents the requested position. The shaft moves the attached arm left or right as the camera detects the hand moving. The servo receives its motor power from the 5 V supply. </p>
 
 <img src="media/IMG_3013.jpeg" alt="servo and esp32." width="400">
 <img src="media/IMG_3010.jpeg" alt="left" width="400">
