@@ -12,11 +12,11 @@
 
 <h1>Final demo</h1>
 
-<p>When the program starts, the Pico reads the arm's angle about 20 times a second and sets the fan's power in proportion to how far the arm is from 45 degrees. Success looks like the arm rising on its own and staying near 45 degrees with nobody touching it.</p>
+<p>computer camera tracking my hand as I move it left and right. OpenCV and MediaPipe will find the palm’s position and convert it into a servo angle. The computer sends that angle over USB to the ESP32, which sends a PWM signal to an MG90S servo so it moves in the corresponding direction. The program uses MediaPipe’s existing hand-tracking model; I am not training a custom machine-learning model. </p>
 
 <!-- To add a video, upload the .mp4 to the media folder and put its name in src.
      Or upload it to YouTube as Unlisted, click Share, then Embed, and paste that code here instead. -->
-<video src="media/final-demo.mp4" controls width="560"></video>
+<video src="media/IMG_3008 (1).mov" controls width="560"></video>
 
 </body>
 </html>
